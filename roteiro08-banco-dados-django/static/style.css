@@ -1,0 +1,279 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f5;
+    color: #1f2d27;
+    margin: 0;
+    padding: 0 1.5rem 3rem;
+}
+
+header {
+    padding: 2rem 0 1rem;
+    text-align: center;
+}
+
+header h1 {
+    color: #1a7a4c;
+    margin-bottom: 0.25rem;
+}
+
+.subtitulo {
+    color: #555;
+    margin-top: 0;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.painel-cadastro {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+#formulario-cadastro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-end;
+}
+
+#formulario-cadastro label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+    color: #333;
+    gap: 0.35rem;
+}
+
+#formulario-cadastro input {
+    padding: 0.5rem 0.6rem;
+    border: 1px solid #cfd8d3;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+#formulario-cadastro button {
+    padding: 0.6rem 1.2rem;
+    background-color: #1a7a4c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#formulario-cadastro button:hover {
+    background-color: #145c3a;
+}
+
+#mensagem-status {
+    margin-top: 0.75rem;
+    font-weight: 600;
+    min-height: 1.2rem;
+}
+
+#mensagem-status.sucesso {
+    color: #1a7a4c;
+}
+
+#mensagem-status.erro {
+    color: #b3261e;
+}
+
+.painel-lista h2 {
+    margin-bottom: 1rem;
+}
+
+.lista-alunos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+}
+
+.card-aluno {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.card-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.card-cabecalho h3 {
+    margin: 0;
+    color: #1f2d27;
+}
+
+.badge {
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.badge-aprovado {
+    background-color: #e2f6ea;
+    color: #1a7a4c;
+}
+
+.badge-reprovado {
+    background-color: #fbe4e2;
+    color: #b3261e;
+}
+
+.badge-sem-notas {
+    background-color: #eee;
+    color: #666;
+}
+
+.info-aluno {
+    margin: 0;
+    color: #444;
+    font-size: 0.9rem;
+}
+
+.bloco-notas h4 {
+    margin: 0 0 0.5rem;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.lista-notas {
+    list-style: none;
+    margin: 0 0 0.75rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.lista-notas li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7f9f8;
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.sem-notas {
+    color: #888;
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+.form-nota {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.form-nota input {
+    padding: 0.4rem 0.5rem;
+    border: 1px solid #cfd8d3;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.input-valor-nota {
+    width: 80px;
+}
+
+.input-descricao-nota {
+    flex: 1;
+    min-width: 120px;
+}
+
+.form-nota button {
+    padding: 0.4rem 0.8rem;
+    background-color: #2f6fed;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.form-nota button:hover {
+    background-color: #1f52b0;
+}
+
+.btn-remover-nota {
+    background: none;
+    border: none;
+    color: #b3261e;
+    cursor: pointer;
+    font-size: 0.8rem;
+    text-decoration: underline;
+    padding: 0;
+}
+
+.acoes-card {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: auto;
+}
+
+.btn-editar,
+.btn-deletar {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.btn-editar {
+    background-color: #fff3cd;
+    color: #7a5c00;
+}
+
+.btn-editar:hover {
+    background-color: #ffe8a3;
+}
+
+.btn-deletar {
+    background-color: #fbe4e2;
+    color: #b3261e;
+}
+
+.btn-deletar:hover {
+    background-color: #f7c9c5;
+}
+
+.lista-vazia,
+.erro-conexao {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #777;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.erro-conexao {
+    color: #b3261e;
+    font-weight: 600;
+}

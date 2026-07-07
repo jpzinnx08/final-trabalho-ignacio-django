@@ -1,0 +1,40 @@
+import django.db.models.deletion
+from django.db import migrations, models
+
+
+class Migration(migrations.Migration):
+
+    initial = True
+
+    dependencies = [
+    ]
+
+    operations = [
+        migrations.CreateModel(
+            name="Aluno",
+            fields=[
+                ("id", models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name="ID")),
+                ("nome", models.CharField(max_length=100)),
+                ("idade", models.PositiveSmallIntegerField()),
+            ],
+            options={
+                "ordering": ["nome"],
+            },
+        ),
+        migrations.CreateModel(
+            name="Nota",
+            fields=[
+                ("id", models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name="ID")),
+                ("valor", models.FloatField()),
+                ("descricao", models.CharField(blank=True, default="", max_length=60)),
+                (
+                    "aluno",
+                    models.ForeignKey(
+                        on_delete=django.db.models.deletion.CASCADE,
+                        related_name="notas",
+                        to="alunos.aluno",
+                    ),
+                ),
+            ],
+        ),
+    ]
